@@ -1,8 +1,8 @@
 # Hi, I'm Barış Yaldız
 
-**Computer Engineer · Full-stack and database development**
+**Backend Developer · Database Analysis**
 
-Computer Engineering graduate based in Istanbul, Turkey. I build web applications with Java, Spring Boot, React and PostgreSQL, and I enjoy bringing machine learning into them. I am looking for opportunities to gain industry experience.
+I am a Computer Engineering graduate based in Istanbul, Turkey. I develop backend applications with Java, Spring Boot and PostgreSQL, with a focus on REST APIs, database design and data analysis. I also build web interfaces with React and bring AI into my projects.
 
 📫 [baryaldiz@gmail.com](mailto:baryaldiz@gmail.com)
 
@@ -12,13 +12,13 @@ Computer Engineering graduate based in Istanbul, Turkey. I build web application
 |---|---|
 | **Backend** | Java, Spring Boot, C#, ASP.NET Core, REST APIs |
 | **Frontend** | JavaScript, React |
-| **Database** | SQL, PostgreSQL, database design |
-| **AI and data** | Python, machine learning, data analysis, TF-IDF, LLM fine-tuning, vector search |
+| **Database** | SQL, PostgreSQL, database design and analysis |
+| **AI and data** | Python, machine learning, data analysis |
 | **Tools** | Docker, Git |
 
 ## Featured project
 
-### 🎬 CineZone · graduation project
+### 🎬 [CineZone](https://github.com/barisyaldz/cinezone) · graduation project
 
 A full-stack movie platform where users discover, watch, rate and discuss films.
 
@@ -29,15 +29,17 @@ A full-stack movie platform where users discover, watch, rate and discuss films.
 
 `Java 21` `Spring Boot` `React` `PostgreSQL` `Docker` `PyTorch`
 
+**[View the code and documentation →](https://github.com/barisyaldz/cinezone)**
+
 ## In progress on GitHub
 
 I am preparing these projects for publication. Their code is not on GitHub yet.
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Film Recommendation** | Recommends films using a locally fine-tuned Qwen model, similarity search on a vector database, TMDB metadata and scraped web data | Python, Qwen, vector database, TMDB API, BeautifulSoup |
+| **Film Recommendation** | Recommends films using a local language model, TMDB metadata and up-to-date web data | Python, Qwen, TMDB API, BeautifulSoup |
 | **Smart Assistant** | Web app with an LLM-based assistant, weather, economic data, daily routine tracking and system monitoring | Java, Spring Boot, React, LLM APIs |
-| **NLP Language Detection** | Language classifier trained on a large multilingual data set, with 94.83% accuracy | Python, TF-IDF, machine learning |
+| **NLP Language Detection** | Language classifier trained on a large multilingual data set, with 94.83% accuracy | Python, machine learning |
 | **Air Pollution Analysis** | Predicts PM2.5 levels in Los Angeles County from more than 1.9M raw EPA records; linear regression performed best of five models, with an R² of 0.76 | Python, time series, regression |
 | **Bank Application Prototype** | Money transfers, currency exchange, balances and secure sign-in | C#, ASP.NET |
 
